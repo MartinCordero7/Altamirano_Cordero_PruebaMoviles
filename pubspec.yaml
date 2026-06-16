@@ -1,0 +1,32 @@
+name: altamirano_cordero_prueba
+description: "Aplicación Flutter con arquitectura MVVM - Contactos, Llamadas y Correo."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Iconos de Cupertino para iOS
+  cupertino_icons: ^1.0.8
+
+  # Gestor de estado con patrón Observer / ChangeNotifier
+  provider: ^6.1.1
+
+  # Cliente HTTP para consumir la API REST de JSONPlaceholder
+  http: ^1.2.0
+
+  # Lanzador de URLs nativas: tel://, mailto://, https://
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
